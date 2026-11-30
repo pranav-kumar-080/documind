@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind",
+  "description": "AI-powered personal PDF knowledge assistant with semantic RAG search, page-level citations, interactive PDF viewer, and study tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
